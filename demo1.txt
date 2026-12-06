@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 this is demo1
+=======
+some data
+>>>>>>> 614663f2b380ca17d256aa3605fcd2509cb8bac3
